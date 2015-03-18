@@ -9,7 +9,20 @@ The following sections provide a number of resolutions to common problems that m
 **RESOLUTION:** To incorporate compiler changes into the OTM-DE application, you must run `mvn install` on the compiler (see the [compiler's command-line build instructions](https://github.com/OpenTravel/OTM-DE-Compiler/wiki/Command-Line-Build-Instructions)).  After the compiler has been installed, you must rebuild the OTM-DE application using its [command-line build instructions](Command-Line-Build-Instructions).
 
 ###Target-Platform-Confusion
+**PROBLEM:** Sometimes, Eclipse will get confused about the plugins and feature dependencies of the target platform.  When this happens, errors will pop up all over the place in the OTM-DE GUI projects.  When you open the `indigo.target` file in the `target-platform` project, you will typically see something like this:
 
+![Broken Target Platform](https://github.com/OpenTravel/OTM-DE-Docs/blob/master/wiki-images/otm-de/otmde-broken-target.png)
 
+**RESOLUTION:** Perform the following steps to resolve this problem:
 
+1. From a command-line window, launch the local Eclipse P2 repository as described in the [command-line build instructions](Command-Line-Build-Instructions).
 
+1. Open the `indigo.target` file and wait for the contents of the target platform to resolve.  This may take a few minutes, but it will end with the sorts of errors shown in the screen shot above.
+
+1. Select all of the location URL's displayed in the target platform editor and click the `Update` button.  It will usually take a few minutes to refresh the contents from each repository.  When the update is finished, the editor should look like the screen shot displayed below.
+
+1. Click the `Set as Target Platform` link and wait for the background tasks to complete.  At the end of this process, the compilation errors should disappear from the other GUI projects.
+
+1. Close the `indigo.target` file WITHOUT SAVING!
+
+![Resolved Target Platform](https://github.com/OpenTravel/OTM-DE-Docs/blob/master/wiki-images/otm-de/otmde-resolved-target.png)
