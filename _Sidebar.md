@@ -8,4 +8,5 @@
     * [Command-Line Build Instructions](Command-Line-Build-Instructions)
     * [Eclipse Workspace Setup](Eclipse-Workspace-Setup)
     * [Contribution Procedures](Contribution-Procedures)
+    * [Resolution to Common Issues](Resolution-To-Common-Issues)
 * **[License](License)**
