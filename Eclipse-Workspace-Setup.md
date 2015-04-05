@@ -22,15 +22,15 @@ Follow these steps to setup the OTM-DE projects in your Eclipse workspace:
 1. Confirm Eclipse restart when prompted.
 
 ###Post-Import Actions
-After the Maven projects have been successfully imported, there will be A LOT of errors.  This is because the target platform (currently Eclipse Indigo) has not yet been assigned.  Perform the following steps to configure your target platform:
+After the Maven projects have been successfully imported, there will be A LOT of errors.  This is because the target platform (currently Eclipse Luna) has not yet been assigned.  Perform the following steps to configure your target platform:
 
 1. From the command-line, you will need to launch a local Eclipse P2 repository.  This process is described in the [Command-Line Build Instructions](Command-Line-Build-Instructions).
 
-1. In Eclipse, open the "indigo.target" file in the "target-definition" project.
+1. In Eclipse, open the "luna.target" file in the "target-definition" project.
 
 1. Wait for the "Resolving Target Definition" background task to finish running.  This may take several minutes, but you will see a list of sub-items appear under each location URL when this is done.
 ![Resolved Targets for OTM-DE](https://github.com/OpenTravel/OTM-DE-Docs/blob/master/wiki-images/otm-de/otmde-resolved-target.png)
 
 1. Click the "Set as Target Platform" link.
 
-1. Close the "indigo.target" file.  If prompted to save, choose to close without saving!
+1. Close the "luna.target" file.  If prompted to save, choose to close without saving!
