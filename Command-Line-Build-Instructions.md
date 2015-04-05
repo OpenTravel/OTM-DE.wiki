@@ -1,12 +1,12 @@
 The command-line build instructions for the OTM-DE application are relatively straightforward.  Prior to attempting a build, the following system requirements should be verified:
 
 ###System Requirements
-* Java 1.6 or 1.7 (version 1.8 is not yet supported)
-* Maven 3.0.5 (later versions of Maven not yet supported)
+* Java 1.7 (version 1.8 is supported, but not used for development)
+* Maven 3.2.1 (version 3.3 will work, but there are some incompatibilities with Eclipse)
 * Git
 
 ###Command-Line Build Instructions
-If you have not already done so, clone the OTM-DE-Compiler repository to your local system.  Once the codebase has been downloaded to your local system, the command-line build for the application is accomplished in two major steps:
+If you have not already done so, clone the OTM-DE repository to your local system.  Once the codebase has been downloaded to your local system, the command-line build for the application is accomplished in two major steps:
 
 **Step 1: Launch Eclipse P2 Repository**
 
@@ -22,7 +22,7 @@ _NOTE: This should only be required prior to the first command-line Maven build,
 **Step 2: Build the Application**
 
 1. Open a second command window and navigate to the root directory of the OTM-DE codebase.
-2. Build the application using the command:
+2. Build the application using the command (omit the `skipTests` to run JUnit tests during the build):
 
 > `$> mvn clean install -DskipTests=true`
 
